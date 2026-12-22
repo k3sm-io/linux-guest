@@ -1,0 +1,117 @@
+{
+  "palette": "github-slate",
+  "palette_overrides": {
+    "bg": "#0a0b0d",
+    "card": "#101216",
+    "subcard": "#161920",
+    "chip": "#1a1d24",
+    "border": "#23262c",
+    "border_light": "#454a53",
+    "fg": "#f3f4f6",
+    "muted": "#9aa1a9",
+    "dim": "#6b7177",
+    "cyan": "#7d97ff",
+    "blue": "#6f88fe",
+    "violet": "#b9c5ff",
+    "teal": "#4cc287",
+    "amber": "#e0a33e",
+    "coral": "#c9302c"
+  },
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "k3sm linux-guest",
+    "eyebrow": "VM GUEST ARTIFACTS  \u00b7  SHA-256 PINNED",
+    "mark": {
+      "svg_file": "../k3sm-mark-flutter.svg",
+      "preserve_colors": true,
+      "tile_from": "#070d3d",
+      "tile_to": "#05092b",
+      "tile_border": "#3a4380"
+    },
+    "headline": [
+      "Reproducible linux/arm64.",
+      "Pinned by sha256."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": [
+      "Unmodified upstream kernel.org Image and byte-deterministic",
+      "k3sm-initramfs.cpio releases for the opt-in vm RuntimeClass."
+    ],
+    "chips": [
+      {
+        "label": "linux/arm64 Image",
+        "accent": "cyan"
+      },
+      {
+        "label": "Byte-Deterministic",
+        "accent": "teal"
+      },
+      {
+        "label": "GPLv2 Source",
+        "accent": "amber"
+      }
+    ],
+    "schematic": {
+      "title": "REPRODUCIBLE RELEASE",
+      "left": {
+        "title": "KERNEL",
+        "sub": "upstream"
+      },
+      "center": {
+        "title": "BUILD",
+        "sub1": "initramfs",
+        "sub2": "sha256sums"
+      },
+      "right": {
+        "title": "VM",
+        "sub": "verified"
+      },
+      "status": "sha256-pinned \u00b7 byte-identical",
+      "status_accent": "teal",
+      "status_pulse": true
+    },
+    "alt": "k3sm linux-guest -- Reproducible linux/arm64. Pinned by sha256."
+  },
+  "nav": [
+    {
+      "label": "runtimed",
+      "url": "https://github.com/k3sm-io/runtimed",
+      "accent": "cyan"
+    },
+    {
+      "label": "k3sm Core",
+      "url": "https://github.com/k3sm-io/k3sm",
+      "accent": "blue"
+    },
+    {
+      "label": "k3sm.io",
+      "url": "https://k3sm.io",
+      "accent": "teal"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "ARTIFACTS  \u00b7  VERIFIED ON USE",
+      "title": "Kernel Image & Initramfs",
+      "accent": "cyan",
+      "url": "https://github.com/k3sm-io/linux-guest/releases",
+      "lines": [
+        "Unmodified upstream kernel.org tarball + committed",
+        "kernel.config and byte-deterministic guest init."
+      ],
+      "footer": "PINNED IN RUNTIMED/PKG/GUESTARTIFACTS"
+    },
+    {
+      "eyebrow": "REPRODUCIBILITY  \u00b7  GPLV2",
+      "title": "Two Builds, Identical Bytes",
+      "accent": "teal",
+      "url": "https://github.com/k3sm-io/runtimed",
+      "lines": [
+        "Independent runs of runtimed/hack/guest-kernel/build.sh",
+        "produce byte-identical outputs with sha256sums."
+      ],
+      "footer": "CORRESPONDING SOURCE PUBLISHED"
+    }
+  ]
+}
